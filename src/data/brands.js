@@ -1,0 +1,27 @@
+export const brands = [
+  { id: "apple", name: "Apple", logoText: "Apple", icon: "Apple", subtitle: "Innovating the Future" },
+  { id: "samsung", name: "Samsung", logoText: "SAMSUNG", icon: "Smartphone", subtitle: "Imagine the Possibilities" },
+  { id: "asus", name: "ASUS", logoText: "ASUS", subtitle: "In Search of Incredible" },
+  { id: "sony", name: "Sony", logoText: "SONY", subtitle: "Be Moved" },
+  { id: "dell", name: "Dell", logoText: "DELL", subtitle: "The Power To Do More" },
+  { id: "lenovo", name: "Lenovo", logoText: "Lenovo", subtitle: "Smarter Technology for All" },
+  { id: "bose", name: "Bose", logoText: "BOSE", subtitle: "Sound Without Compromise" },
+  { id: "logitech", name: "Logitech", logoText: "logitech", subtitle: "Defy Logic" },
+  { id: "intel", name: "Intel", logoText: "INTEL", subtitle: "Leap Ahead" },
+  { id: "corsair", name: "Corsair", logoText: "CORSAIR", subtitle: "Precision Engineering" },
+  { id: "sandisk", name: "Sandisk", logoText: "SanDisk", subtitle: "Speed & Reliability" },
+  { id: "canon", name: "Canon", logoText: "Canon", subtitle: "Delighting You Always" },
+  { id: "dji", name: "DJI", logoText: "DJI", subtitle: "Future of Possible" },
+  { id: "fujifilm", name: "Fujifilm", logoText: "FUJIFILM", subtitle: "Value from Innovation" },
+  { id: "gopro", name: "GoPro", logoText: "GoPro", subtitle: "Be a HERO" },
+  { id: "google", name: "Google", logoText: "Google", subtitle: "Build for Everyone" },
+  { id: "motorola", name: "Motorola", logoText: "MOTOROLA", subtitle: "Hello Moto" },
+  { id: "nokia", name: "Nokia", logoText: "NOKIA", subtitle: "Connecting People" },
+  { id: "baseus", name: "Baseus", logoText: "Baseus", subtitle: "Base on User" },
+  { id: "belkin", name: "Belkin", logoText: "belkin", subtitle: "Be Ready" },
+  { id: "otterbox", name: "OtterBox", logoText: "OtterBox", subtitle: "Protect Your World" },
+  { id: "ariete", name: "Ariete", logoText: "Ariete", subtitle: "Italian Design" },
+  { id: "bamix", name: "Bamix", logoText: "bamix", subtitle: "The Swiss Appliance" },
+  { id: "bosch", name: "Bosch", logoText: "BOSCH", subtitle: "Invented for Life" }
+];
+

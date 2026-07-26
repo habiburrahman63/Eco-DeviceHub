@@ -1,0 +1,6 @@
+{
+  "name": "DeviceHub - Electronics Store",
+  "description": "A premium, production-ready Electronics eCommerce store for flagship mobile devices, laptops, gaming gear, and appliances.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
